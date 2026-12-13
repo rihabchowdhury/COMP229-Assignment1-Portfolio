@@ -1,5 +1,4 @@
 
-import React from "react";
 import webDevelopmentImage from "../assets/web-development.png";
 
 function Services() {
