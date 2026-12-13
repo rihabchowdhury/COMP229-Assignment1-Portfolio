@@ -27,6 +27,7 @@ body {
 }
 
 
+
 header {
   background-color: #123456;
   color: white;
@@ -38,8 +39,6 @@ header h2 {
   margin-top: 10px;
   font-size: 24px;
 }
-
-
 
 .logo {
   display: flex;
@@ -56,8 +55,6 @@ header h2 {
   font-weight: bold;
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
 }
-
-
 
 nav {
   margin-top: 15px;
@@ -84,6 +81,8 @@ nav a:hover {
   text-decoration: underline;
 }
 
+
+
 h1 {
   color: #123456;
   font-size: 36px;
@@ -97,6 +96,7 @@ p {
   font-size: 18px;
   line-height: 1.7;
 }
+
 
 
 main {
@@ -119,6 +119,7 @@ main p {
 }
 
 
+
 .about-button {
   display: inline-block;
   background-color: #007bff;
@@ -133,6 +134,8 @@ main p {
 .about-button:hover {
   background-color: #0056b3;
 }
+
+
 
 .about-section {
   background-color: white;
@@ -158,7 +161,6 @@ main p {
   line-height: 1.8;
 }
 
-
 .profile-image {
   display: block;
   width: 180px;
@@ -170,7 +172,6 @@ main p {
   margin: 20px auto;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
-
 
 .resume-button {
   display: inline-block;
@@ -188,6 +189,7 @@ main p {
 .resume-button:hover {
   background-color: #0056b3;
 }
+
 
 
 .projects-section {
@@ -213,7 +215,6 @@ main p {
   margin-top: 30px;
   align-items: stretch;
 }
-
 
 .project-card {
   background-color: white;
@@ -241,7 +242,6 @@ main p {
   line-height: 1.6;
 }
 
-
 .project-image {
   display: block;
   width: 100%;
@@ -252,6 +252,7 @@ main p {
   border: 1px solid #e0e0e0;
   margin-bottom: 15px;
 }
+
 
 
 .education-section {
@@ -274,6 +275,8 @@ main p {
 .education-container {
   display: flex;
   justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
   margin-top: 30px;
 }
 
@@ -318,6 +321,26 @@ main p {
   margin: 0 auto;
 }
 
+
+
+.services-image-container {
+  max-width: 750px;
+  width: 90%;
+  margin: 30px auto;
+  text-align: center;
+}
+
+.services-banner-image {
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto;
+}
+
+
+
 .services-container {
   display: flex;
   justify-content: center;
@@ -326,7 +349,6 @@ main p {
   margin-top: 30px;
   align-items: stretch;
 }
-
 
 .service-card {
   background-color: white;
@@ -354,6 +376,7 @@ main p {
 }
 
 
+
 .contact-section {
   background-color: white;
   padding: 50px 25px;
@@ -377,7 +400,6 @@ main p {
   font-size: 18px;
   line-height: 1.8;
 }
-
 
 .contact-form {
   display: flex;
@@ -422,7 +444,6 @@ main p {
   min-height: 120px;
 }
 
-
 .contact-form button {
   background-color: #007bff;
   color: white;
@@ -441,6 +462,7 @@ main p {
 }
 
 
+
 footer {
   background-color: #123456;
   color: white;
@@ -453,6 +475,7 @@ footer p {
   font-size: 16px;
   margin: 0;
 }
+
 
 
 @media (max-width: 900px) {
@@ -471,8 +494,8 @@ footer p {
   main {
     padding: 50px 20px;
   }
-
 }
+
 
 
 @media (max-width: 600px) {
@@ -545,12 +568,29 @@ footer p {
     padding: 30px 15px;
   }
 
+  .education-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
   .education-card {
     padding: 20px;
   }
 
   .services-section {
     padding: 30px 15px;
+  }
+
+  
+
+  .services-image-container {
+    width: 100%;
+    margin: 20px auto;
+  }
+
+  .services-banner-image {
+    height: auto;
+    max-height: 350px;
   }
 
   .service-card {
@@ -579,5 +619,4 @@ footer p {
   footer p {
     font-size: 14px;
   }
-
 }
