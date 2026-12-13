@@ -1,16 +1,50 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# My React Portfolio Website
 
-Currently, two official plugins are available:
+## Project Description
+This is my personal portfolio website developed for COMP229 Assignment 1.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The website showcases my background, education, projects, technical skills, and services as a Software Engineering Technology student at Centennial College.
 
-## React Compiler
+## Technologies Used
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Website Pages
+1. Home
+2. About Me
+3. Projects
+4. Education
+5. Services
+6. Contact Me
 
-## Expanding the ESLint configuration
+## Features
+- Responsive website design
+- Navigation menu
+- Project showcase
+- Education and technical skills
+- Services illustration
+- Contact form
+- Resume PDF link
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation Instructions
+
+1. Clone the GitHub repository.
+2. Open the project folder in VS Code.
+3. Run the following commands:
+
+```bash
+npm install
+npm run dev
+```
+
+4. Open the local URL displayed in the terminal.
+
+## Author
+Rihab Chowdhury
+
+## Course
+COMP229 - Web Application Development
